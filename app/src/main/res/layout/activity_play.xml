@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rl_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activity.PlayActivity">
+
+
+    <xyz.doikki.videoplayer.player.VideoView
+        android:id="@+id/player"
+        android:layout_width="match_parent"
+        android:layout_height="222dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/iv_imgs"
+            android:layout_width="130dp"
+            android:layout_height="180dp" />
+
+        <TextView
+            android:id="@+id/tvJX"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:text="TextView"
+            android:textIsSelectable="true" />
+    </LinearLayout>
+
+    <com.ctetin.expandabletextviewlibrary.ExpandableTextView
+        android:id="@+id/exp_textview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="15dp"
+        android:lineSpacingExtra="4dp"
+        android:textColor="#99FFFFFF"
+        android:textSize="14sp"
+        app:ep_contract_color="#ffffff"
+        app:ep_expand_color="#ffffff"
+        app:ep_max_line="2"
+        app:ep_need_contract="true"
+        app:ep_need_expand="true"
+        app:ep_need_link="false"
+        app:ep_need_mention="false" />
+
+    <Button
+        android:id="@+id/qiehuan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Exo" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_details"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="4dp"
+        android:nestedScrollingEnabled="false" />
+
+</LinearLayout>

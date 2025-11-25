@@ -1,0 +1,119 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    compileSdk 30
+
+    defaultConfig {
+        applicationId "com.example.movie"
+        minSdk 21
+        targetSdk 30
+        versionCode 1
+        versionName "1.0.1"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.palette:palette:1.0.0'
+
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'com.google.android.material:material:1.3.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.0.4'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation project(path: ':dkplayer-java')
+//    implementation project(path: ':dkplayer-players')
+//    implementation project(path: ':dkplayer-playersE')
+    testImplementation 'junit:junit:4.+'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.2'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.3.0'
+
+
+    //ButterKnife
+    implementation 'com.jakewharton:butterknife:10.2.3'
+    annotationProcessor 'com.jakewharton:butterknife-compiler:10.2.3'
+
+    //permission
+//    implementation 'com.yanzhenjie:permission:2.0.0-rc11'
+    implementation 'com.yanzhenjie:permission:2.0.3'
+    //状态栏
+    implementation 'com.gyf.barlibrary:barlibrary:2.3.0'
+
+//适配
+//    implementation 'me.jessyan:autosize:1.1.2'
+
+    //Glide
+    implementation 'com.github.bumptech.glide:glide:4.12.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.12.0'
+
+//    implementation 'com.qmuiteam:qmui:2.0.0-alpha10'
+//    Android App 沉浸式状态栏解决方案https://github.com/laobie/StatusBarUtil
+//    implementation 'com.jaeger.statusbarutil:library:1.5.1'
+
+
+    //OkGo
+    implementation 'com.lzy.net:okgo:3.0.4'
+    implementation 'com.alibaba:fastjson:1.2.73'
+
+//Android智能下拉刷新框架
+    implementation  'io.github.scwang90:refresh-layout-kernel:2.0.5'      //核心必须依赖
+    implementation  'io.github.scwang90:refresh-header-classics:2.0.5'    //经典刷新头
+    implementation  'io.github.scwang90:refresh-footer-classics:2.0.5'    //经典加载
+
+    implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:3.0.11"
+
+    //Glide支持webp动图的库
+    implementation "com.github.zjupure:webpdecoder:2.0.4.12.0"
+
+    implementation 'com.github.MZCretin:ExpandableTextView:v1.6.1'
+//    # 可选，使用exoplayer进行解码
+    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.5'
+
+//    # 可选，使用ijkplayer进行解码
+    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.5'
+
+
+    implementation  'com.github.florent37:glidepalette:2.1.2'
+
+
+
+
+
+
+    implementation 'com.google.code.gson:gson:2.8.7'
+
+
+
+
+
+//2600及以上版本，需要使用如下Maven命令
+////火山引擎maven仓库地址
+//    maven{url 'https://artifact.bytedance.com/repository/Volcengine/'}
+////穿山甲maven仓库地址
+//    maven{url 'https://artifact.bytedance.com/repository/pangle'}
+//为保证兼容性 建议使用广告SDK版本
+//    implementation 'com.pangle.cn:ads-sdk-pro:4.6.0.7'
+//    implementation ('com.pangle.cn:pangrowth-sdk:2.9.0.4'){
+//        exclude group: 'com.pangle.cn', module: 'partner-live-sdk'
+//        exclude group: 'com.pangle.cn', module: 'pangrowth-novel-sdk'
+//        exclude group: 'com.pangle.cn', module: 'pangrowth-game-sdk'
+//        exclude group: 'com.pangle.cn', module: 'pangrowth-luckycat-sdk'
+//        exclude group: 'com.pangle.cn', module: 'pangrowth-reward-sdk'
+//        exclude group: 'com.pangle.cn', module: 'partner-luckycat-api-sdk'
+//        exclude group: 'com.pangle.cn', module: 'pangrowth-luckycat-api'
+//    }
+
+}
